@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "revision": 1,
+  "revision": 2,
   "store": {
     "build": 200,
     "version": "2.0.0"
@@ -229,6 +229,60 @@
       "need": "Experimental",
       "speed": "Unplayable",
       "id": "MG",
+      "kind": "lab"
+    },
+    {
+      "name": "Moto Racer",
+      "system": "PC",
+      "repo": "ChloeZoey/MotoRacer3DS",
+      "need": "GOG copy + PC build",
+      "speed": "Manual setup",
+      "id": "MR",
+      "kind": "manual"
+    },
+    {
+      "name": "Zelda: Oracle of Ages",
+      "system": "GBC",
+      "repo": "VRamses/oracle-recompiled",
+      "need": "Build with own ROM",
+      "speed": "Manual setup",
+      "id": "OA",
+      "kind": "manual"
+    },
+    {
+      "name": "Zelda: Oracle of Seasons",
+      "system": "GBC",
+      "repo": "VRamses/oracle-recompiled",
+      "need": "Build with own ROM",
+      "speed": "Manual setup",
+      "id": "OS",
+      "kind": "manual"
+    },
+    {
+      "name": "Princess Crown",
+      "system": "SATURN",
+      "repo": "maskofsin/PrincessCrownRecomp",
+      "need": "Disc, BIOS + PC build",
+      "speed": "Experimental",
+      "id": "PC",
+      "kind": "lab"
+    },
+    {
+      "name": "Persona 2: Innocent Sin",
+      "system": "PSP",
+      "repo": "Garloulou/Persona2-Recomp-3ds-port",
+      "need": "PSP game + PC build",
+      "speed": "Work in progress",
+      "id": "P2",
+      "kind": "lab"
+    },
+    {
+      "name": "RondoRecomp",
+      "system": "3DS",
+      "repo": "IIR4/RondoRecomp-3DS",
+      "need": "Development project",
+      "speed": "Not playable",
+      "id": "RR",
       "kind": "lab"
     }
   ]
