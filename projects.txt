@@ -1,3 +1,9 @@
+willharalson-rgb/silksong-3ds
+azubirif/3ds-basic-movement
+joao-rab/zakuro-plus
+jsillick/TWiLightMenu
+meandmydawgcoco-collab/dream-team-pc
+Yagami-Murakami/MetalSlug-Old3DS
 Gogo-Fogo/NeighboursFromHell-3DS-Port
 TuxSH/3ds_browserhax_common
 kleo/alpine-3ds
