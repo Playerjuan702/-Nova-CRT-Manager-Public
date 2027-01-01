@@ -1,3 +1,17 @@
+IvanSteuerberg/PocketXP
+Cleover/acnl-decomp
+logynburnes/ani3ds
+anelectronicfan/CitroGX
+norteylabs/Game-Format-Converter-Enhanced
+shl0bn0bydh-gif/3decker-NX
+JackUnderTheHood/MH4G-MH4U-Reverse-Engineering-and-Mod-Research
+meandmydawgcoco-collab/superstar-saga-pc
+thetalldutchie/Minecraft3D-for-Unofficial-1.10
+frankjniu/BlueOrb
+MajorLOL/AIPlaysAll
+Hailey-Ross/azahar
+dmikey/cara
+Sebaister/3dswebpokedex
 orenatobr/3dscontext
 VenomAbu/fire-emblem-awakening-pt-br
 CursedTolonos/xenoblade-chronicles-3d-enhanced-edition
