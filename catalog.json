@@ -1,0 +1,235 @@
+{
+  "schema": 2,
+  "revision": 1,
+  "store": {
+    "build": 200,
+    "version": "2.0.0"
+  },
+  "games": [
+    {
+      "name": "Banjo-Kazooie",
+      "system": "N64",
+      "repo": "oneup03/BanjoRecomp3D",
+      "asset": "BanjoRecomp.3dsx",
+      "data": "/3ds/BanjoRecomp/BK.z64",
+      "need": "US 1.0",
+      "speed": "Up to 60 interpolated",
+      "id": "BK",
+      "kind": "download"
+    },
+    {
+      "name": "Banjo-Tooie",
+      "system": "N64",
+      "repo": "oneup03/Tooie3D",
+      "asset": "Tooie3D.3dsx",
+      "data": "/3ds/Tooie3D/BanjoTooie.z64",
+      "need": "US cartridge",
+      "speed": "30 / 60 interpolated",
+      "id": "BT",
+      "kind": "download"
+    },
+    {
+      "name": "Donkey Kong 64",
+      "system": "N64",
+      "repo": "oneup03/Donkey-Kong-64-3D",
+      "asset": "DK64.3dsx",
+      "data": "/3ds/DK64/DK64.z64",
+      "need": "US cartridge",
+      "speed": "Up to 60 interpolated",
+      "id": "DK",
+      "kind": "download"
+    },
+    {
+      "name": "Goemon 64",
+      "system": "N64",
+      "repo": "oneup03/Goemon64Recomp3D",
+      "asset": "Goemon64.3dsx",
+      "data": "/3ds/Goemon64/mnsg.us.z64",
+      "need": "Mystical Ninja US",
+      "speed": "Up to 60 interpolated",
+      "id": "GO",
+      "kind": "download"
+    },
+    {
+      "name": "Pokemon Stadium 2",
+      "system": "N64",
+      "repo": "leonzordhue/N64-3DS-Ports",
+      "asset": "PokemonStadium2-3DS.3dsx",
+      "data": "/3ds/PokemonStadium2/stadium2.z64",
+      "need": "US NP3E",
+      "speed": "Beta / GB Tower",
+      "id": "S2",
+      "kind": "download",
+      "depth": 10
+    },
+    {
+      "name": "Mischief Makers",
+      "system": "N64",
+      "repo": "leonzordhue/N64-3DS-Ports",
+      "asset": "MischiefMakers3DS.3dsx",
+      "data": "/3ds/MischiefMakers/mischiefmakers.z64",
+      "need": "US Rev 1",
+      "speed": "60 FPS in stage 1",
+      "id": "MM",
+      "kind": "download",
+      "depth": 10
+    },
+    {
+      "name": "Diddy Kong Racing",
+      "system": "N64 PORT",
+      "repo": "chrispelletier-gif/Diddy-Kong-Racing-3DS",
+      "asset": "dkr.3dsx",
+      "data": "/3ds/dkr/baserom.z64",
+      "need": "US 1.0",
+      "speed": "Playable / alpha",
+      "id": "DR",
+      "kind": "download"
+    },
+    {
+      "name": "F-Zero X",
+      "system": "N64 PORT",
+      "repo": "cruxxxxxx/gdx-3ds",
+      "asset": "G-Diffuser-3DS-N3DS.3dsx",
+      "data": "/3ds/gdiffuser/fzerox.o2r",
+      "need": "PC: make both O2Rs",
+      "speed": "Playable / standard",
+      "id": "FX",
+      "kind": "download",
+      "extra": "/3ds/gdiffuser/gdiffuser.o2r"
+    },
+    {
+      "name": "Sonic Adventure",
+      "system": "DC",
+      "repo": "EthanB100/SARecomp3DS",
+      "asset": "sarecomp3ds.cia",
+      "data": "/3ds/sarecomp/*.gdi",
+      "need": "PAL GDI + tracks",
+      "speed": "20-30 FPS reported",
+      "id": "SA",
+      "kind": "download",
+      "file": "SonicAdventure.cia"
+    },
+    {
+      "name": "Conker's Bad Fur Day",
+      "system": "N64",
+      "repo": "Raihwy3/Conker3DSRecomp",
+      "asset": "conker-3ds-recomp-*.cia",
+      "data": "/3ds/ConkerRecomp/CBFD.z64",
+      "need": "US retail",
+      "speed": "Playable / beta",
+      "id": "CB",
+      "kind": "download",
+      "file": "ConkerRecomp.cia"
+    },
+    {
+      "name": "Persona 3 Portable",
+      "system": "PSP",
+      "repo": "endercodezz/P3P3DS",
+      "asset": "",
+      "data": "/p3p3ds/*.iso",
+      "need": "PC prep / ULUS-10512",
+      "speed": "Near 30 FPS",
+      "id": "P3",
+      "kind": "manual"
+    },
+    {
+      "name": "Custom Robo",
+      "system": "GC",
+      "repo": "alexander-clawthorne/custom-robo-recomp",
+      "asset": "",
+      "data": "",
+      "need": "Build from GXCE01",
+      "speed": "Variable speed",
+      "id": "CR",
+      "kind": "manual"
+    },
+    {
+      "name": "New Super Mario Bros. Wii",
+      "system": "WII",
+      "repo": "bowsercaddye/NSMBWii-3DS-Recomp",
+      "asset": "",
+      "data": "/3ds/nsmbw/game.iso",
+      "need": "US rev 2 + PC build",
+      "speed": "Slow on hardware",
+      "id": "NW",
+      "kind": "manual"
+    },
+    {
+      "name": "Link's Awakening DX",
+      "system": "GBC",
+      "repo": "sp00nznet/linksawakening-portable",
+      "asset": "",
+      "data": "",
+      "need": "Desktop installer",
+      "speed": "Gameplay tested",
+      "id": "DX",
+      "kind": "manual"
+    },
+    {
+      "name": "Smash Bros. 64",
+      "system": "N64 PORT",
+      "repo": "2gifts/smash64-3ds",
+      "asset": "",
+      "data": "",
+      "need": "Build from US 1.0",
+      "speed": "Playable",
+      "id": "64",
+      "kind": "manual"
+    },
+    {
+      "name": "Smash Bros. Melee",
+      "system": "GC PORT",
+      "repo": "2gifts/melee-3ds",
+      "asset": "",
+      "data": "",
+      "need": "Build from US 1.02",
+      "speed": "CPU / Training",
+      "id": "VS",
+      "kind": "manual"
+    },
+    {
+      "name": "Star Wars Episode I: Racer",
+      "system": "N64",
+      "repo": "GBAtemp thread 685895",
+      "asset": "",
+      "data": "/3ds/racer/baserom.z64",
+      "need": "See forum for files",
+      "speed": "Playable",
+      "id": "R1",
+      "kind": "manual"
+    },
+    {
+      "name": "Symphony of the Night",
+      "system": "PS1",
+      "repo": "randygil/SymphonyRecomp-3DS",
+      "asset": "",
+      "data": "",
+      "need": "Experimental",
+      "speed": "Azahar test only",
+      "id": "SN",
+      "kind": "lab"
+    },
+    {
+      "name": "SimCity",
+      "system": "SNES",
+      "repo": "linuxkafe/SimCity-3DS-Port",
+      "asset": "",
+      "data": "/SimCity(USA).sfc",
+      "need": "Experimental",
+      "speed": "Too slow / no sound",
+      "id": "SC",
+      "kind": "lab"
+    },
+    {
+      "name": "Super Mario Galaxy",
+      "system": "WII",
+      "repo": "RobinVRL/Super-Mario-Galaxy-3DS",
+      "asset": "",
+      "data": "",
+      "need": "Experimental",
+      "speed": "Unplayable",
+      "id": "MG",
+      "kind": "lab"
+    }
+  ]
+}
