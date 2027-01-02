@@ -1,3 +1,13 @@
+fearkov/engawa
+zJairO/CitroGX
+yangyws/azahar-rf-zh
+fenol038-png/Luma3DS
+kloiol/SBHB_3ds
+johnjohnsonjohns501-prog/Project-Double-Rock
+Sakaban0/3dsSaveEditHub
+Unpugged/RpgMV3DS
+Unpugged/VxAce3DS
+Dr-Wily/pretendo-LAN
 Tomyendo/Hibou
 QuizFabric/QuizFabric-3DS-V2
 mnaoki20081106-afk/3ds-FTPD-moded
@@ -1488,10 +1498,3 @@ neobrain/citra
 cpp3ds/cpp3ds
 devkitPro/libctru
 squk/ROP-Loader
-taintedzodiac/relaymyhome
-yanisliu/wb3ds
-yellows8/hotspotconf-tool
-EasyRPG/Player
-neimod/ctr
-donatj/PHP-JPGMPO-to-Stereo-JPEG
-3dshax/3ds
