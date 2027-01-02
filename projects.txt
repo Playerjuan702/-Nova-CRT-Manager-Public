@@ -1,3 +1,13 @@
+TheSilverDen/romm3ds
+aria-na-grande/3dii-u
+Danon4ic/Pocket-Gateway
+DXstarman/DevilSummoner3DS
+Akoi89/mhxx-english-fixup
+xxlplay37/Red3D
+Spongeroberto/crusader-no-remorse-3ds
+PilotOfAsuka/orcs-elves-ii-3ds
+wigwoo1/Sonic-Adventure-DC-Decomp
+Nico8324/emura
 ShaRus90/NFSUG-3DS-Enhanced
 FaithStudio/spotify3ds
 FaithStudio/3ds-recorder
