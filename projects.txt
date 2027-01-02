@@ -1,3 +1,11 @@
+ShaRus90/NFSUG-3DS-Enhanced
+FaithStudio/spotify3ds
+FaithStudio/3ds-recorder
+orenatobr/3ds-contextmenu
+niart120/ponkan-driver
+SloppyTheClown/DBFusions-Decomp
+Olmectron/toronja
+Anxietytimmy/Polaris-3DS
 FaithStudio/CitroGX
 DXstarman/B3313-Unabandoned-3DS
 EduDicaseGameplay/X3DS-Trimmer
