@@ -1,3 +1,11 @@
+Alexeido/Luma3DS
+JareBear856/bumper-damage-a-3ds-game
+JareBear856/bumper-damage-a-homebrew-3ds-game
+JepongDevxyz/DevxyzPlay
+JackRuss9/dq83ds-vita
+reeceFannon/Bravely-Default-Second-Streetpass-Hex-Documentation
+2b-zipper/Video_player_for_3DS
+kinnay/NintendoClients
 HunterBowTen/3ds-pkg-manager
 HunterBowTen/3ds-homebrew-catalog
 Cicero48/azahar
@@ -1490,11 +1498,3 @@ devinacker/prboom-3ds
 Dewiiid/3ds-homebrew-browser
 yellows8/3ds_browserhax_common
 Rinnegatamante/RPG-Maker-3DS
-Symbitic/CTRJS
-mid-kid/CakeHax
-rust3ds/ctru-rs-old
-cpp3ds/gl3ds
-danielhoherd/homepass
-capito27/Pasta-CFW
-xerpi/sfillib
-raulbojalil/jezzball3ds
