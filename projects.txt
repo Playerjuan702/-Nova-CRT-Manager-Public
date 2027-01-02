@@ -1,3 +1,12 @@
+zxp2087-create/SkylandersCoreOfLight
+wushanru/CitroGX
+Anriadev/project-domremy
+Yu08083/YuStore
+art1stizin/CitroGX
+shinra-electric/azahar
+wjmkr/3ds-riichi
+adh64/Cemu3DS
+seanchou0615-lab/astra3ds-os
 Reqrefusion/NeighboursFromHell-3DS-Port
 bavrumov/koopas-revenge-2-3ds
 Space-Raler/Tiny-3ds-Backup-Manager
