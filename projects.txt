@@ -1,3 +1,8 @@
+Reqrefusion/NeighboursFromHell-3DS-Port
+bavrumov/koopas-revenge-2-3ds
+Space-Raler/Tiny-3ds-Backup-Manager
+lucdubois/dq11-3ds-en-mods
+HabzdaBalint/azahar
 radicalten/sms-3ds-SalvieMundi
 XDomain1212/azahar-rf
 EduDicaseGameplay/X3DS
