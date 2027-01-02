@@ -1,3 +1,8 @@
+Tomyendo/Hibou
+QuizFabric/QuizFabric-3DS-V2
+mnaoki20081106-afk/3ds-FTPD-moded
+RadiantDelux/ace-attorney-3ds-es
+MercuryUwU/the-new-tetris-3ds
 arkeyan-forge/racing
 arkeyan-forge/trap-team
 arkeyan-forge/swap-force
