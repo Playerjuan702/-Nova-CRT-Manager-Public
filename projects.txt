@@ -1,3 +1,15 @@
+Sousoute/-Version-meraude-Nx
+SeBytev3/Parallax3DS
+gidoly/amberlith
+LoXewyX/pocket-native-mod
+Sinuhe7Ra/DragonQuest8Recomp-3DS
+zapputeevee/KHFM3DS
+fluxbun/zenonia3-3ds
+Jackaparker/gub
+meandmydawgcoco-collab/sonic-generations-pc
+bryanhull/muse-for-3ds
+HoppiTex/3Beans3D
+Octoblimp/NFSU2-3DS
 willharalson-rgb/silksong-3ds
 azubirif/3ds-basic-movement
 joao-rab/zakuro-plus
