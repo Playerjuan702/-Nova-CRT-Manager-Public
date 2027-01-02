@@ -1,3 +1,17 @@
+radicalten/sms-3ds-SalvieMundi
+XDomain1212/azahar-rf
+EduDicaseGameplay/X3DS
+MichelRodriguez95/HellsGate
+Gogo-Fogo/UltimateNinjaImpact-3DS-Updates
+rzkowskii/MKDD3DS-Native
+pawerink123-boop/pawerink-converter-3ds
+kairi99/cmr2-3ds
+DarknessMetal7/Rede-Fantasma-3DS
+jsillick/InputRedirectionClient-Qt
+edremix/Dr-Mario-Miracle-Cure-3DS-HD-PC-Port-by-edremix
+nibbles517/sa3-3ds
+ogumaza/3sf
+premohq/PlayTendoh
 chrimebookplayer-maker/3dsdroid
 anxkhn/Guide_3DS
 JareBear856/bumper-damage-3ds-game-
